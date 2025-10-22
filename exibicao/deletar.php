@@ -16,13 +16,13 @@ if ($para == "idagencia") {
     $sql = "DELETE FROM cliente_correntista WHERE idcliente_correntista = $id";
     mysqli_query($con, $sql);
 } else if ($para == "conta_bancaria") {
-    $sql = "DELETE FROM conta_bancaria WHERE idagencia = $id";
+    $sql = "DELETE FROM conta_bancaria WHERE idconta_bancaria = $id";
     mysqli_query($con, $sql);
 } else if ($para == "instituicao_financeira") {
-    $sql = "DELETE FROM instituicao_financeira WHERE idagencia = $id";
+    $sql = "DELETE FROM instituicao_financeira WHERE idinstituicao_financeira = $id";
     mysqli_query($con, $sql);
 } else if ($para == "movimentacao") {
-    $sql = "DELETE FROM movimentacao WHERE idagencia = $id";
+    $sql = "DELETE FROM movimentacao WHERE idmovimentacao = $id";
     mysqli_query($con, $sql);
 }
 

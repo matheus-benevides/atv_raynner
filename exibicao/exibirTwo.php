@@ -4,12 +4,12 @@ $user = "root";
 $pass = "";
 $db = "benebank";
 
-$sql = "SELECT movimetacao.idagencia,
-               
+$sql = "SELECT movimetacao.idconta_bancaria,
+            movimentacao.idagencia
         FROM
             movimentacao
         INNER JOIN
-            movimentacao on 
+            movimentacao on movimentacao.idconta 
 "
 
 // select conta_bancaria.idcliente,

@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     top: 0;
@@ -8,15 +8,17 @@
     box-sizing: border-box;
     transition: 0.5s all ease-in-out;
 }
-:root{
+
+:root {
     --corFundo: #f9f9f9;
     --corTxt: #000;
     --corTxtClaro: #FFF;
     --corBrds: gray;
-    
-    --sombra: 3px 5px 4px rgba(0,0,0,0.3);
+
+    --sombra: 5px 4px 6px rgba(0, 0, 0, 0.3);
 }
-body{
+
+body {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -24,24 +26,118 @@ body{
     height: 100vh;
     background: var(--corFundo) fixed;
 }
-.caixa-principal{
+
+section {
     width: 65%;
-    max-width: 520px;
+    max-width: 720px;
     height: auto;
     border: 2px solid var(--corBrds);
-    border-radius: 1em;
-    padding: 10px;
+    border-radius: 10px;
+    padding: 12px;
     box-shadow: var(--sombra);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
-.caixa-principal button{
-    background: var(--corTxt) fixed;
-    color: var(--corTxtClaro);
-    width: 150px;
-    height: 60px;
-    border-radius: 0.5em;
-    padding: 10px 20px;
+
+section div {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+section button {
+    width: 130px;
+    height: 35px;
+    padding: 5px;
     border: none;
-    cursor: pointer;
-    box-shadow: var(--sombra);
+    border-radius: 5px;
+    border: 2px solid var(--corTxt);
     font-weight: bold;
+    cursor: pointer;
+    background: var(--corTxt);
+    color: var(--corTxtClaro);
+
+    &:hover {
+        border: 2px solid var(--corTxt);
+        background: var(--corFundo);
+        color: var(--corTxt);
+    }
+}
+
+.caixa-form {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+#btnSS {
+    width: 130px;
+    height: 60px;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    border: 2px solid var(--corTxt);
+    font-weight: bold;
+    cursor: pointer;
+    background: var(--corTxt);
+    color: var(--corTxtClaro);
+
+    &:hover {
+        border: 2px solid var(--corTxt);
+        background: var(--corFundo);
+        color: var(--corTxt);
+    }
+}
+
+.caixa-input {
+    box-shadow: var(--sombra);
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.caixa-input input, .caixa-input select{
+    width: 100%;
+    border: 2px solid var(--corBrds);
+    border-radius: 5px;
+    background: transparent;
+    padding: 5px;
+}
+
+.caixa-input label {
+    width: 100%;
+    display: block;
+    text-align: left;
+}
+
+table{
+    background: var(--corTxt);
+    width: 95%;
+    height: 600px;
+    overflow: auto;
+    color: var(--corTxtClaro);
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+thead th{
+    padding: 10px;
+}
+tbody{
+    background: var(--corTxtClaro);
+    color: var(--corTxt);
+    border-radius: 10px;
+    border-radius: 5px;
 }

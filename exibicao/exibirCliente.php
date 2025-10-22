@@ -33,6 +33,7 @@
     echo "<th>CPF</th>";
     echo "<th>Telefone</th>";
     echo "<th>Data</th>";
+    echo "<th>Ações</th>";
     echo "</thead>";
     echo "<tbody>";
     while ($linha = mysqli_fetch_array($executando)) {
@@ -42,7 +43,7 @@
         echo "<td>" . $linha['endereco'] . "</td>";
         echo "<td>" . $linha['cpf'] . "</td>";
         echo "<td>" . $linha['telefone'] . "</td>";
-        echo "<td>" . $linha['data'] . "</td>";
+        echo "<td>" . $linha['data_nascimento'] . "</td>";
         echo "<td><div class='btns_acoes'><a href='deletar.php?id=" . $linha['idcliente_correntista'] . "&para=idcliente_correntista'>Deletar</a></div></td>";
         echo "</tr>";
     }

@@ -17,16 +17,16 @@
 <body>
     <section class="caixa-principal">
         <div class="caixa-items">
-            <button onclick="window.location.href='cadastros/instituicao.php'">Cadastrar Instituição</button>
-            <button onclick="window.location.href='cadastros/agencia.php'">Cadastrar Agência</button>
-            <button onclick="window.location.href='cadastros/cliente.php'">Cadastrar Cliente</button>
-            <button onclick="window.location.href='cadastros/conta.php'">Cadastrar Conta Bancaria</button>
-            <button onclick="window.location.href='cadastros/movimentacao.php'">Cadastrar Movimentação</button>
-            <button onclick="window.location.href='exibicao/exibirInstituicao.php'">Exibir Instituições</button>
-            <button onclick="window.location.href='exibicao/exibirAgencia.php'">Exibir Agências</button>
-            <button onclick="window.location.href='exibicao/exibirCliente.php'">Exibir Clientes</button>
-            <button onclick="window.location.href='exibicao/exibirContas.php'">Exibir Contas Bancarias</button>
-            <button onclick="window.location.href='exibicao/exibirMovimentacao.php'">Exibir Movimentações</button>
+            <button id="btnSS" onclick="window.location.href='cadastros/instituicao.php'">Cadastrar Instituição</button>
+            <button id="btnSS" onclick="window.location.href='cadastros/agencia.php'">Cadastrar Agência</button>
+            <button id="btnSS" onclick="window.location.href='cadastros/cliente.php'">Cadastrar Cliente</button>
+            <button id="btnSS" onclick="window.location.href='cadastros/conta.php'">Cadastrar Conta Bancaria</button>
+            <button id="btnSS" onclick="window.location.href='cadastros/movimentacao.php'">Cadastrar Movimentação</button>
+            <button id="btnSS" onclick="window.location.href='exibicao/exibirInstituicao.php'">Exibir Instituições</button>
+            <button id="btnSS" onclick="window.location.href='exibicao/exibirAgencia.php'">Exibir Agências</button>
+            <button id="btnSS" onclick="window.location.href='exibicao/exibirCliente.php'">Exibir Clientes</button>
+            <button id="btnSS" onclick="window.location.href='exibicao/exibirContas.php'">Exibir Contas Bancarias</button>
+            <button id="btnSS" onclick="window.location.href='exibicao/exibirMovimentacao.php'">Exibir Movimentações</button>
         </div>
     </section>
 
