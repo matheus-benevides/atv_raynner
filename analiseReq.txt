@@ -1,0 +1,11 @@
+No início de nossas aulas tivemos um exercício que denotava uma conta bancaria vamos agora criar um novo projeto para o nosso software de gerenciamento bancário, esse sistema devera conter:
+
+- 5 TABELAS, com as seguintes denominações:
+	- 1° tabela: INSTITUIÇÃO FINANCEIRA
+	- 2° tabela: AGÊNCIA
+	- 3° tabela: CONTA BANCARIA
+	- 4° tabela: CORRENTISTA OU CLIENTE
+	- 5° tabela: MOVIMENTAÇÃO
+
+Você deverá construir uma aplicação que possa dar manutenção de inclusão, consulta e exclusão nessas 5 tabelas.
+Após criar todas essas funções criar uma aplicação para fazer lançamentos bancários de debito e crédito em cada conta, e realizar sua consulta de saldo atual.
